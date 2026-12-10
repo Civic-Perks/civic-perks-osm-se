@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":59.32,"west":15.44,"north":59.33,"east":15.45},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/2000060316",59.32571,15.44437,"","public_transport/platform"],["node/3430892183",59.32577,15.44438,"Löre","highway/bus_stop"]]}

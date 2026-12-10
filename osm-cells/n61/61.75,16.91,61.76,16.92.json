@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":61.75,"west":16.91,"north":61.76,"east":16.92},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/4315151523",61.75851,16.91122,"","public_transport/platform"],["node/4315151548",61.75857,16.91121,"Åkre","highway/bus_stop"]]}

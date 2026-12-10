@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":60.54,"west":16.76,"north":60.55,"east":16.77},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/6498670224",60.54279,16.7663,"","public_transport/platform"],["node/6498670223",60.54281,16.76645,"Ursa","highway/bus_stop"]]}

@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":60.31,"west":15.85,"north":60.32,"east":15.86},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/5891563758",60.31228,15.85443,"","amenity/post_box"],["way/289419755",60.31736,15.8569,"Karlmyran","landuse/forest"]]}

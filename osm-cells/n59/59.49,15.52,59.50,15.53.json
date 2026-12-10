@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":59.49,"west":15.52,"north":59.5,"east":15.53},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/5209228241",59.49818,15.52002,"","public_transport/platform"],["node/5209228242",59.49823,15.52007,"Österhammar S","highway/bus_stop"]]}

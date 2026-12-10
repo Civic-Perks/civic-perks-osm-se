@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":59.23,"west":15.41,"north":59.24,"east":15.42},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/4523592746",59.23059,15.41097,"","public_transport/platform"],["node/684454",59.23061,15.41105,"Stortorpsvägen","highway/bus_stop"]]}

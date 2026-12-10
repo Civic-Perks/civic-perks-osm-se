@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":59.45,"west":18.44,"north":59.46,"east":18.45},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/1633681719",59.45399,18.44545,"Losten","amenity/ferry_terminal"],["way/150456017",59.45542,18.44576,"Losten","landuse/forest"]]}

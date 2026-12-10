@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":59.46,"west":15.56,"north":59.47,"east":15.57},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/4356574190",59.46323,15.56143,"","public_transport/platform"],["node/4356573142",59.46328,15.56154,"Ekebyhammar","highway/bus_stop"]]}

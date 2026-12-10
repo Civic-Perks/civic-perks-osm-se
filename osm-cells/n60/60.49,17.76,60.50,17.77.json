@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":60.49,"west":17.76,"north":60.5,"east":17.77},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/12620516733",60.49525,17.76207,"","amenity/post_box"],["node/12620516734",60.49545,17.762,"Sund","highway/bus_stop"]]}

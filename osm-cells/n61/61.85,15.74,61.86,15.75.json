@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":61.85,"west":15.74,"north":61.86,"east":15.75},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/5030380782",61.85691,15.74541,"","public_transport/platform"],["node/4065957672",61.85698,15.74543,"Steget","highway/bus_stop"]]}

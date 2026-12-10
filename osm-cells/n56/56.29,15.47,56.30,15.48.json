@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":56.29,"west":15.47,"north":56.3,"east":15.48},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/5835013509",56.29956,15.47565,"","amenity/post_box"],["node/5835013511",56.29988,15.4754,"Berg","highway/bus_stop"]]}

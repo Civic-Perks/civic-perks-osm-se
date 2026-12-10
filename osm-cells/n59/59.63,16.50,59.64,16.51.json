@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":59.63,"west":16.5,"north":59.64,"east":16.51},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["way/115011826",59.63522,16.50941,"","amenity/parking"],["node/13108204007",59.63957,16.5084,"Billsta","highway/bus_stop"]]}

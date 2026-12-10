@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":60.35,"west":16.78,"north":60.36,"east":16.79},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/3411368576",60.3533,16.78036,"","public_transport/platform"],["node/3411369442",60.35333,16.78048,"Österbor","highway/bus_stop"]]}

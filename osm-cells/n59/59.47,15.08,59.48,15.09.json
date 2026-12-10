@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":59.47,"west":15.08,"north":59.48,"east":15.09},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/4069226546",59.47994,15.08893,"","public_transport/platform"],["node/4069224416",59.47998,15.08897,"Stora Mon","highway/bus_stop"]]}

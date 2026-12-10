@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":60.69,"west":16.64,"north":60.7,"east":16.65},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/4121602403",60.69,16.64081,"Frimodigs","highway/bus_stop"],["node/4121602541",60.69002,16.64102,"","public_transport/platform"]]}

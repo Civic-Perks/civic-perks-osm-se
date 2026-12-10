@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":57.5,"west":13.34,"north":57.51,"east":13.35},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/10744099724",57.50087,13.34135,"","amenity/charging_station"],["node/1021187898",57.50132,13.34087,"Bilisten","amenity/fuel"]]}

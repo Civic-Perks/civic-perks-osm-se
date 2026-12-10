@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":60.13,"west":15.44,"north":60.14,"east":15.45},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/5000646342",60.13139,15.44165,"","public_transport/platform"],["node/5237792463",60.13142,15.44165,"Backbyn skolan","highway/bus_stop"]]}

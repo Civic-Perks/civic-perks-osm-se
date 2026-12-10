@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":64.85,"west":18.75,"north":64.86,"east":18.76},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/8460911791",64.85079,18.75815,"","amenity/parking"],["way/995401508",64.85398,18.75444,"Stryckfors","landuse/residential"]]}

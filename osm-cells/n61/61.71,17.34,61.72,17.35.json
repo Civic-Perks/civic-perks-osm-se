@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":61.71,"west":17.34,"north":61.72,"east":17.35},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/2686903901",61.71025,17.34973,"","amenity/parking"],["node/5024908273",61.71386,17.34186,"Båtmanstorpet","highway/bus_stop"]]}

@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":60.63,"west":15.84,"north":60.64,"east":15.85},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/3666158743",60.63553,15.84229,"","public_transport/stop_position"],["way/295062274",60.63944,15.84269,"Hedvallen","leisure/pitch"]]}

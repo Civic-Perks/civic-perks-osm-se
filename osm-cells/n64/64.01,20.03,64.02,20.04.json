@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":64.01,"west":20.03,"north":64.02,"east":20.04},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/2335446158",64.01049,20.03486,"","amenity/parking"],["node/2066911309",64.01569,20.03116,"Signilsbäck","highway/bus_stop"]]}

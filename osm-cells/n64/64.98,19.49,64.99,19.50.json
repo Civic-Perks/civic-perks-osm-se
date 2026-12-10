@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":64.98,"west":19.49,"north":64.99,"east":19.5},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/13574310668",64.98353,19.49012,"","amenity/parking"],["way/179940539",64.98869,19.49076,"Norsjö Golfklubb","leisure/golf_course"]]}

@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":60.44,"west":14.53,"north":60.45,"east":14.54},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/4706313797",60.44518,14.53027,"","public_transport/platform"],["node/13275104",60.44523,14.53027,"Hjulbäck","highway/bus_stop"]]}

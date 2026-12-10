@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":59.36,"west":15.06,"north":59.37,"east":15.07},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/3429512878",59.36651,15.06888,"","public_transport/platform"],["node/2338517415",59.36655,15.06885,"Fallavägen","highway/bus_stop"]]}

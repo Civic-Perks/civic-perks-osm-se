@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":60.68,"west":16.34,"north":60.69,"east":16.35},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/11799322600",60.68367,16.34509,"","public_transport/platform"],["node/2223565627",60.68369,16.34511,"Stocksbo","highway/bus_stop"]]}

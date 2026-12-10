@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":55.81,"west":13.05,"north":55.82,"east":13.06},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/6779489353",55.81305,13.05205,"","amenity/post_box"],["way/340386374",55.81527,13.05455,"Björnslund","landuse/farmyard"]]}

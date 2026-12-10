@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":60.04,"west":17.51,"north":60.05,"east":17.52},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/12424536803",60.04009,17.51273,"","amenity/post_box"],["node/6871401673",60.04012,17.51253,"Hagaberg","highway/bus_stop"]]}

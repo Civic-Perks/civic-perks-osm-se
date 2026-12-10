@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":64.85,"west":14.25,"north":64.86,"east":14.26},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/11081141117",64.85815,14.25705,"","amenity/water_point"],["node/11081141112",64.8584,14.25828,"","amenity/sanitary_dump_station"]]}

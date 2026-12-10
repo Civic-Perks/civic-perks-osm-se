@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":56.7,"west":15.53,"north":56.71,"east":15.54},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/10740085992",56.70342,15.53992,"AMB Industri","amenity/charging_station"],["way/318285020",56.70411,15.53938,"","amenity/parking"]]}

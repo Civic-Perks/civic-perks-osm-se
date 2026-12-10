@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":61.32,"west":16.75,"north":61.33,"east":16.76},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/5003862477",61.32852,16.75965,"","public_transport/platform"],["node/5003853807",61.32859,16.75983,"Nolhed","highway/bus_stop"]]}

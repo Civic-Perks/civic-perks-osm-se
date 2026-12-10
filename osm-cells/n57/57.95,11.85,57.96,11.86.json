@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":57.95,"west":11.85,"north":57.96,"east":11.86},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/265641678",57.95171,11.85001,"Hammar","highway/bus_stop"],["way/1306015651",57.95301,11.8523,"","amenity/parking"]]}

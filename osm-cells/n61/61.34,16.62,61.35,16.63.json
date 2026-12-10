@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":61.34,"west":16.62,"north":61.35,"east":16.63},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/5003502037",61.34971,16.6209,"","public_transport/platform"],["node/5003502038",61.34977,16.6209,"Berga","highway/bus_stop"]]}

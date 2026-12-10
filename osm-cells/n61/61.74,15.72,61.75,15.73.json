@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":61.74,"west":15.72,"north":61.75,"east":15.73},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/12013309843",61.74679,15.72885,"","amenity/public_bath"],["way/1304336236",61.74713,15.72932,"","amenity/parking"]]}

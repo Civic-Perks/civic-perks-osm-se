@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":60.46,"west":18.41,"north":60.47,"east":18.42},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/440383846",60.46873,18.41156,"","amenity/post_box"],["node/12791915798",60.46957,18.41076,"Norrboda","highway/bus_stop"]]}

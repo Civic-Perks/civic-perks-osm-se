@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":57.64,"west":18.35,"north":57.65,"east":18.36},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/4322086503",57.64711,18.35132,"Hästnäsvägen","highway/bus_stop"],["way/363028326",57.64824,18.35468,"","amenity/parking"]]}

@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":59.54,"west":17.63,"north":59.55,"east":17.64},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/12980602247",59.54002,17.63217,"CNG Bro","amenity/fuel"],["way/1419206422",59.54062,17.63282,"","amenity/charging_station"]]}

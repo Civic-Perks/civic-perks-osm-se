@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":61.82,"west":16.15,"north":61.83,"east":16.16},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/4331187718",61.82127,16.15824,"","public_transport/platform"],["node/4331187157",61.82134,16.15829,"Julias","highway/bus_stop"]]}

@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":59.18,"west":15.04,"north":59.19,"east":15.05},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/6458105187",59.18629,15.04069,"","public_transport/platform"],["node/6458105188",59.18629,15.04069,"Västås","highway/bus_stop"]]}

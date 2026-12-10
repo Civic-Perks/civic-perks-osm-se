@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":60.99,"west":15.21,"north":61,"east":15.22},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/5012821986",60.9912,15.21813,"Västanå vägskäl","highway/bus_stop"],["node/5012791866",60.99122,15.21825,"","public_transport/platform"]]}

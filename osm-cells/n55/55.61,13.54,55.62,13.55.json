@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":55.61,"west":13.54,"north":55.62,"east":13.55},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/3330884503",55.61598,13.54758,"","amenity/post_box"],["node/3168652370",55.61929,13.54959,"Hemmestorps fure","highway/bus_stop"]]}

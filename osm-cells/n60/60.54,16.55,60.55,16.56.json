@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":60.54,"west":16.55,"north":60.55,"east":16.56},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/4580394001",60.54553,16.55865,"","public_transport/platform"],["node/4580394000",60.54559,16.55869,"Lövstigen","highway/bus_stop"]]}

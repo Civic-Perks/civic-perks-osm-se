@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":61.84,"west":16.66,"north":61.85,"east":16.67},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/4331362708",61.84841,16.66696,"","public_transport/platform"],["node/4331362218",61.84844,16.66699,"Lötas","highway/bus_stop"]]}

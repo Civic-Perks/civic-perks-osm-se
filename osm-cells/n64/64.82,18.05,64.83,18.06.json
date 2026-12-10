@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":64.82,"west":18.05,"north":64.83,"east":18.06},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/1851616659",64.82681,18.05109,"","public_transport/platform"],["node/1851617130",64.82686,18.0512,"Blåviksjön","highway/bus_stop"]]}

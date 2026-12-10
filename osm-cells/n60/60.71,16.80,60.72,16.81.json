@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":60.71,"west":16.8,"north":60.72,"east":16.81},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/5001693759",60.71235,16.80641,"","public_transport/platform"],["node/4805372740",60.71242,16.80655,"Skönvik","highway/bus_stop"]]}

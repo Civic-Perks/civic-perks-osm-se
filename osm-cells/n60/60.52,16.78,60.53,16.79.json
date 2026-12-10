@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":60.52,"west":16.78,"north":60.53,"east":16.79},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/11799184061",60.52133,16.78084,"","public_transport/platform"],["node/269128967",60.52136,16.78096,"Nystigen","highway/bus_stop"]]}

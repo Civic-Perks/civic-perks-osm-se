@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":60.72,"west":15.8,"north":60.73,"east":15.81},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/5794523408",60.72049,15.80258,"","public_transport/platform"],["node/289417226",60.72058,15.80251,"Brännan","highway/bus_stop"]]}

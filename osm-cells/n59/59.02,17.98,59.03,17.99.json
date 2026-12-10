@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":59.02,"west":17.98,"north":59.03,"east":17.99},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["way/965742130",59.02109,17.98377,"","amenity/parking"],["node/5940130848",59.02442,17.981,"Hammersta","highway/bus_stop"]]}

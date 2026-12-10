@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":59.41,"west":16.97,"north":59.42,"east":16.98},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/4262585134",59.41977,16.97979,"","amenity/post_box"],["node/11051699990",59.41985,16.97989,"Tegelbruksvägen","highway/bus_stop"]]}

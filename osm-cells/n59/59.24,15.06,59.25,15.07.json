@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":59.24,"west":15.06,"north":59.25,"east":15.07},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/6306933055",59.24219,15.06849,"","public_transport/platform"],["node/6306933058",59.24225,15.06851,"Källerud","highway/bus_stop"]]}

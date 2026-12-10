@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":60.74,"west":15.93,"north":60.75,"east":15.94},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/5794524281",60.74354,15.9367,"","public_transport/platform"],["node/5794524667",60.74358,15.93669,"Ön","highway/bus_stop"]]}

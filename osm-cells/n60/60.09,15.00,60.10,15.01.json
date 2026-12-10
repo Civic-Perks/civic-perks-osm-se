@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":60.09,"west":15,"north":60.1,"east":15.01},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/4692782696",60.09503,15.00063,"","public_transport/platform"],["node/4692782697",60.09504,15.00055,"Bergslagsbyn övre","highway/bus_stop"]]}

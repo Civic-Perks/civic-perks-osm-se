@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":55.42,"west":14.21,"north":55.43,"east":14.22},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/5181447046",55.42326,14.21567,"","amenity/post_box"],["node/3337049660",55.42362,14.21527,"Sandby väg 18","highway/bus_stop"]]}

@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":61.93,"west":15.54,"north":61.94,"east":15.55},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/5030380744",61.93107,15.5401,"","public_transport/platform"],["node/5030380745",61.93113,15.54015,"Nyhed","highway/bus_stop"]]}

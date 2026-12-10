@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":59.61,"west":17.39,"north":59.62,"east":17.4},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/12046683874",59.61483,17.39367,"Granlund","highway/bus_stop"],["way/391803365",59.61905,17.39053,"","emergency/ambulance"]]}

@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":60.44,"west":16.18,"north":60.45,"east":16.19},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/4698072641",60.44043,16.18321,"","public_transport/platform"],["node/4698072642",60.44048,16.18328,"Kallbäck","highway/bus_stop"]]}

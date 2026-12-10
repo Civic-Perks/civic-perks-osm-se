@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":59.21,"west":17.3,"north":59.22,"east":17.31},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["way/232143403",59.21703,17.30114,"","emergency/yes"],["node/1260644481",59.21711,17.30928,"Sjövreta","highway/bus_stop"]]}
