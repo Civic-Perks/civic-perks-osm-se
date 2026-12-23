@@ -4,8 +4,9 @@ The named places and the cities of **Sweden** (SE), cut so
 a map can read one part at a time. Every row is `[id, lat, lon, name, kind]`: the OSM id,
 the point, the name and the tag pair that draws it.
 
-- 722,100 places in 54 part(s) of this repository
-- 182,392 cities, towns, villages and hamlets in 15 file(s) under `cities/`
+- 721,737 places in 54 part(s) of this repository
+- 182,400 cities, towns, villages and hamlets in 15 file(s) under `cities/`
+- 108,555 transport stops and 4,902 route relations under `transport/` (stops `[id, lat, lon, name, kind, mode, routeIds[]]`; routes `[routeId, mode, ref, name, from, to, operator, colour, destinations[], stops[]]`)
 - source: OpenStreetMap, Geofabrik extract
 - licence: ODbL-1.0 — data © OpenStreetMap contributors
 
@@ -15,7 +16,7 @@ country's OpenStreetMap extract by `mirror/country_jobs/` in the Civic Perks rep
 
 ## Cities
 
-The cities and towns this repository names — **28 cities**, **296 towns** and 182,068 smaller settlements, 182,392 rows in all:
+The cities and towns this repository names — **28 cities**, **296 towns** and 182,076 smaller settlements, 182,400 rows in all:
 
 | City | Kind | Latitude | Longitude |
 | --- | --- | ---: | ---: |
